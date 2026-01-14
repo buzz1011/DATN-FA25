@@ -1,0 +1,121 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3a9752b0c8e144801967e6897679604b, type: 3}
+  m_Name: vHierarchy Data
+  m_EditorClassIdentifier: 
+  sceneDatas_byGuid:
+    keys:
+    - 8c9cfa26abfee488c85f1582747f6a02
+    - 52fc772c6b931e54aaee079ab2ecc4ba
+    - 36375304e10fae1419343a8c71bb808d
+    - 42dea141a0ce4414ba4ae7b944d63970
+    - 35f5527777b8416448395e27004e92aa
+    - bd8109d5a0b448744ba02e0e4ef89967
+    - b9c5cab9758f3bd4cac382edc72391e7
+    - cde5a09673c101d4d9e5fbbd9a6e294d
+    values:
+    - goDatas_byGlobalId:
+        keys:
+        - globalObjectIdString: GlobalObjectId_V1-2-8c9cfa26abfee488c85f1582747f6a02-1903838054-0
+        - globalObjectIdString: GlobalObjectId_V1-2-8c9cfa26abfee488c85f1582747f6a02-2284703958040854817-741185113
+        - globalObjectIdString: GlobalObjectId_V1-2-8c9cfa26abfee488c85f1582747f6a02-1819483889-0
+        - globalObjectIdString: GlobalObjectId_V1-2-8c9cfa26abfee488c85f1582747f6a02-6707934055155698800-343163431
+        - globalObjectIdString: GlobalObjectId_V1-2-8c9cfa26abfee488c85f1582747f6a02-3411061695815591788-728139577
+        - globalObjectIdString: GlobalObjectId_V1-2-8c9cfa26abfee488c85f1582747f6a02-619394800-0
+        - globalObjectIdString: GlobalObjectId_V1-2-8c9cfa26abfee488c85f1582747f6a02-1354475763-0
+        - globalObjectIdString: GlobalObjectId_V1-2-8c9cfa26abfee488c85f1582747f6a02-565169870-0
+        - globalObjectIdString: GlobalObjectId_V1-2-8c9cfa26abfee488c85f1582747f6a02-1927772416-0
+        - globalObjectIdString: GlobalObjectId_V1-2-8c9cfa26abfee488c85f1582747f6a02-1036627688-0
+        - globalObjectIdString: GlobalObjectId_V1-2-8c9cfa26abfee488c85f1582747f6a02-1919310135257609504-741185113
+        values:
+        - colorIndex: 2
+          iconNameOrGuid: 
+        - colorIndex: 2
+          iconNameOrGuid: 
+        - colorIndex: 4
+          iconNameOrGuid: Folder Icon
+        - colorIndex: 7
+          iconNameOrGuid: AvatarMask On Icon
+        - colorIndex: 9
+          iconNameOrGuid: 
+        - colorIndex: 4
+          iconNameOrGuid: 
+        - colorIndex: 7
+          iconNameOrGuid: 
+        - colorIndex: 6
+          iconNameOrGuid: 
+        - colorIndex: 4
+          iconNameOrGuid: 
+        - colorIndex: 4
+          iconNameOrGuid: 
+        - colorIndex: 2
+          iconNameOrGuid: 
+    - goDatas_byGlobalId:
+        keys: []
+        values: []
+    - goDatas_byGlobalId:
+        keys:
+        - globalObjectIdString: GlobalObjectId_V1-2-36375304e10fae1419343a8c71bb808d-6707934055155698800-3116899713559725456
+        values:
+        - colorIndex: 6
+          iconNameOrGuid: 
+    - goDatas_byGlobalId:
+        keys:
+        - globalObjectIdString: GlobalObjectId_V1-2-42dea141a0ce4414ba4ae7b944d63970-461524306-0
+        - globalObjectIdString: GlobalObjectId_V1-2-42dea141a0ce4414ba4ae7b944d63970-7323730653792847213-1409658948
+        - globalObjectIdString: GlobalObjectId_V1-2-42dea141a0ce4414ba4ae7b944d63970-7323730653792847213-176156892
+        - globalObjectIdString: GlobalObjectId_V1-2-42dea141a0ce4414ba4ae7b944d63970-7685591612913337690-6208917737208416387
+        values:
+        - colorIndex: 2
+          iconNameOrGuid: 
+        - colorIndex: 5
+          iconNameOrGuid: 
+        - colorIndex: 5
+          iconNameOrGuid: 
+        - colorIndex: 4
+          iconNameOrGuid: 
+    - goDatas_byGlobalId:
+        keys:
+        - globalObjectIdString: GlobalObjectId_V1-2-35f5527777b8416448395e27004e92aa-7323730653792847213-1878445556
+        - globalObjectIdString: GlobalObjectId_V1-2-35f5527777b8416448395e27004e92aa-1309396826959901576-528301054
+        - globalObjectIdString: GlobalObjectId_V1-2-35f5527777b8416448395e27004e92aa-2439474683876779040-909400586
+        - globalObjectIdString: GlobalObjectId_V1-2-35f5527777b8416448395e27004e92aa-7323730653792847213-1041858038
+        - globalObjectIdString: GlobalObjectId_V1-2-35f5527777b8416448395e27004e92aa-7323730653792847213-334829992
+        - globalObjectIdString: GlobalObjectId_V1-2-35f5527777b8416448395e27004e92aa-426203445-0
+        values:
+        - colorIndex: 2
+          iconNameOrGuid: 
+        - colorIndex: 5
+          iconNameOrGuid: 
+        - colorIndex: 3
+          iconNameOrGuid: 
+        - colorIndex: 2
+          iconNameOrGuid: 
+        - colorIndex: 2
+          iconNameOrGuid: 
+        - colorIndex: 5
+          iconNameOrGuid: 
+    - goDatas_byGlobalId:
+        keys:
+        - globalObjectIdString: GlobalObjectId_V1-2-bd8109d5a0b448744ba02e0e4ef89967-7323730653792847213-357576248
+        values:
+        - colorIndex: 5
+          iconNameOrGuid: 
+    - goDatas_byGlobalId:
+        keys: []
+        values: []
+    - goDatas_byGlobalId:
+        keys:
+        - globalObjectIdString: GlobalObjectId_V1-2-cde5a09673c101d4d9e5fbbd9a6e294d-120039177-0
+        values:
+        - colorIndex: 2
+          iconNameOrGuid: 

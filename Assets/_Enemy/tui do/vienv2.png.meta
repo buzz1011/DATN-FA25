@@ -1,0 +1,413 @@
+fileFormatVersion: 2
+guid: 62cb926d016e3574fa4a591dac025e7e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5532629181826534719
+    second: vienv2_0
+  - first:
+      213: 1698490640700549641
+    second: vienv2_1
+  - first:
+      213: 4298667541634901702
+    second: vienv2_2
+  - first:
+      213: -5389151905409122956
+    second: vienv2_3
+  - first:
+      213: -6639791679490520433
+    second: vienv2_4
+  - first:
+      213: -3179885930257362835
+    second: vienv2_5
+  - first:
+      213: 3518736516836976915
+    second: vienv2_6
+  - first:
+      213: -4237687794349758766
+    second: vienv2_7
+  - first:
+      213: -6783479374551266605
+    second: vienv2_8
+  - first:
+      213: -2123947435577407473
+    second: vienv2_9
+  - first:
+      213: -933191092704072523
+    second: vienv2_10
+  - first:
+      213: -6707632077377312134
+    second: vienv2_11
+  - first:
+      213: 8682794908763014820
+    second: vienv2_12
+  - first:
+      213: 834143637399805646
+    second: vienv2_13
+  - first:
+      213: -1049546099496157145
+    second: vienv2_14
+  - first:
+      213: -5977002889282928631
+    second: vienv2_15
+  - first:
+      213: -150309290215793245
+    second: vienv2_16
+  - first:
+      213: 8165557547079398906
+    second: vienv2_17
+  - first:
+      213: 4663335216591272230
+    second: vienv2_18
+  - first:
+      213: 5691950497096996598
+    second: vienv2_19
+  - first:
+      213: -3495598177238465735
+    second: vienv2_20
+  - first:
+      213: -8485703092071331788
+    second: vienv2_21
+  - first:
+      213: -5013143243095203385
+    second: vienv2_22
+  - first:
+      213: 8983625572647984841
+    second: vienv2_23
+  - first:
+      213: -922990418201330896
+    second: vienv2_24
+  - first:
+      213: -1624540130784813429
+    second: vienv2_25
+  - first:
+      213: 7038045632225262696
+    second: vienv2_26
+  - first:
+      213: -5324802714331002192
+    second: vienv2_27
+  - first:
+      213: 1405562146817697775
+    second: vienv2_28
+  - first:
+      213: 5147605481810610018
+    second: vienv2_29
+  - first:
+      213: -9164982082892565393
+    second: vienv2_30
+  - first:
+      213: 3979018516801830116
+    second: vienv2_31
+  - first:
+      213: -8689418501757951184
+    second: vienv2_32
+  - first:
+      213: 368636022173494518
+    second: vienv2_33
+  - first:
+      213: -1949997081261463139
+    second: vienv2_34
+  - first:
+      213: 9209406302524155894
+    second: vienv2_35
+  - first:
+      213: 5386755997537244813
+    second: vienv2_36
+  - first:
+      213: -888840309661737627
+    second: vienv2_37
+  - first:
+      213: -4903479022649146482
+    second: vienv2_38
+  - first:
+      213: -5695691984273868755
+    second: vienv2_39
+  - first:
+      213: 8750627877193077851
+    second: vienv2_40
+  - first:
+      213: 4765979998975381355
+    second: vienv2_41
+  - first:
+      213: -6741283562648858299
+    second: vienv2_42
+  - first:
+      213: 8627140420020467027
+    second: vienv2_43
+  - first:
+      213: -3625028969611656085
+    second: vienv2_44
+  - first:
+      213: -1957498166923547090
+    second: vienv2_45
+  - first:
+      213: 2682560179062798061
+    second: vienv2_46
+  - first:
+      213: -6827217478529909421
+    second: vienv2_47
+  - first:
+      213: -3454181384403352215
+    second: vienv2_48
+  - first:
+      213: -2987206248809055447
+    second: vienv2_49
+  - first:
+      213: -7004641832355406360
+    second: vienv2_50
+  - first:
+      213: 8118389168380887724
+    second: vienv2_51
+  - first:
+      213: 5794768134751298167
+    second: vienv2_52
+  - first:
+      213: 4694344477214748973
+    second: vienv2_53
+  - first:
+      213: 8954991658295489246
+    second: vienv2_54
+  - first:
+      213: 4909502420836889652
+    second: vienv2_55
+  - first:
+      213: -3546499505733949446
+    second: vienv2_56
+  - first:
+      213: 7787914743882219451
+    second: vienv2_57
+  - first:
+      213: 6503635609757459814
+    second: vienv2_58
+  - first:
+      213: -6900321271437940154
+    second: vienv2_59
+  - first:
+      213: 2931358762478791869
+    second: vienv2_60
+  - first:
+      213: -8927182363295232118
+    second: vienv2_61
+  - first:
+      213: 3110188115147110218
+    second: vienv2_62
+  - first:
+      213: 4403331483802704709
+    second: vienv2_63
+  - first:
+      213: 5872742035037169474
+    second: vienv2_64
+  - first:
+      213: -3772710115583210425
+    second: vienv2_65
+  - first:
+      213: 2881944435398664303
+    second: vienv2_66
+  - first:
+      213: 2463609044435864271
+    second: vienv2_67
+  - first:
+      213: 1557323359855766447
+    second: vienv2_68
+  - first:
+      213: 6014381939459161509
+    second: vienv2_69
+  - first:
+      213: -4875811572773304782
+    second: vienv2_70
+  - first:
+      213: 2131991003347001772
+    second: vienv2_71
+  - first:
+      213: -6428716845235461447
+    second: vienv2_72
+  - first:
+      213: 4980955786585773155
+    second: vienv2_73
+  - first:
+      213: -6340014641961689014
+    second: vienv2_74
+  - first:
+      213: 6789364122921011966
+    second: vienv2_75
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 120
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: vienv2_75
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 0
+        width: 5
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efa0d7db2baa83e50800000000000000
+      internalID: 6789364122921011966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vienv2_0
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 292
+        width: 213
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00c4001828ee64541aa9d9a9a97ed4d3
+      internalID: -1214384155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vienv2_1
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 0
+        width: 730
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b85e36337b13e5e4a8dca641a177f1fa
+      internalID: 1223621168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 25f5974acbb4f25438d2d0a7b7acd80f
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      vienv2_0: -1214384155
+      vienv2_1: 1223621168
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,480 @@
+fileFormatVersion: 2
+guid: 13a9ad4ac5cb6304a9f261fdbc7db127
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1330141902269329007
+    second: atlas0 #00000326_0
+  - first:
+      213: -214749206126138083
+    second: atlas0 #00000326_1
+  - first:
+      213: 758734036483598535
+    second: atlas0 #00000326_2
+  - first:
+      213: 2650033446627840459
+    second: atlas0 #00000326_3
+  - first:
+      213: -3290544674284267352
+    second: atlas0 #00000326_4
+  - first:
+      213: -1753037001541659160
+    second: atlas0 #00000326_5
+  - first:
+      213: 5023124430378565659
+    second: atlas0 #00000326_6
+  - first:
+      213: 3043858434129565279
+    second: atlas0 #00000326_7
+  - first:
+      213: -5879017696513335447
+    second: atlas0 #00000326_8
+  - first:
+      213: -1334225067406164752
+    second: atlas0 #00000326_9
+  - first:
+      213: 8025843581148131939
+    second: atlas0 #00000326_10
+  - first:
+      213: 9066526271075342615
+    second: atlas0 #00000326_11
+  - first:
+      213: 3402971202869222887
+    second: atlas0 #00000326_12
+  - first:
+      213: -2434799702702757748
+    second: atlas0 #00000326_13
+  - first:
+      213: 3222755828632606481
+    second: atlas0 #00000326_14
+  - first:
+      213: -1080219704661707423
+    second: atlas0 #00000326_15
+  - first:
+      213: -136647958636049569
+    second: atlas0 #00000326_16
+  - first:
+      213: 4935576289027809109
+    second: atlas0 #00000326_17
+  - first:
+      213: 7699737575588732832
+    second: atlas0 #00000326_18
+  - first:
+      213: 404352932569387296
+    second: atlas0 #00000326_19
+  - first:
+      213: 2963250596112561482
+    second: atlas0 #00000326_20
+  - first:
+      213: -7850018912883532194
+    second: atlas0 #00000326_21
+  - first:
+      213: -1858347909511875911
+    second: atlas0 #00000326_22
+  - first:
+      213: 9120275641066608735
+    second: atlas0 #00000326_23
+  - first:
+      213: 3548717637981704378
+    second: atlas0 #00000326_24
+  - first:
+      213: 9164355350936974908
+    second: atlas0 #00000326_25
+  - first:
+      213: 1337312040928413993
+    second: atlas0 #00000326_26
+  - first:
+      213: -2926107284063847652
+    second: atlas0 #00000326_27
+  - first:
+      213: 6585216650413738320
+    second: atlas0 #00000326_28
+  - first:
+      213: -7585320080519929586
+    second: atlas0 #00000326_29
+  - first:
+      213: -6510551945066655206
+    second: atlas0 #00000326_30
+  - first:
+      213: -4711061697117044187
+    second: atlas0 #00000326_31
+  - first:
+      213: 2872568985954420523
+    second: atlas0 #00000326_32
+  - first:
+      213: 2025770444043078662
+    second: atlas0 #00000326_33
+  - first:
+      213: -7747659268421280520
+    second: atlas0 #00000326_34
+  - first:
+      213: 8220113058202546778
+    second: atlas0 #00000326_35
+  - first:
+      213: 6059110393512063869
+    second: atlas0 #00000326_36
+  - first:
+      213: 1946379167518547212
+    second: atlas0 #00000326_37
+  - first:
+      213: -7192936471508395919
+    second: atlas0 #00000326_38
+  - first:
+      213: -2965311191265979403
+    second: atlas0 #00000326_39
+  - first:
+      213: 7539518825822095565
+    second: atlas0 #00000326_40
+  - first:
+      213: 7052627734958692054
+    second: atlas0 #00000326_41
+  - first:
+      213: 8547523515482844903
+    second: atlas0 #00000326_42
+  - first:
+      213: 3332808646409232946
+    second: atlas0 #00000326_43
+  - first:
+      213: 7706451578303048163
+    second: atlas0 #00000326_44
+  - first:
+      213: 5868910604497134580
+    second: atlas0 #00000326_45
+  - first:
+      213: -2193255920783290586
+    second: atlas0 #00000326_46
+  - first:
+      213: -2649708909319658542
+    second: atlas0 #00000326_47
+  - first:
+      213: 7603354155341625818
+    second: atlas0 #00000326_48
+  - first:
+      213: 5114100053702728032
+    second: atlas0 #00000326_49
+  - first:
+      213: -3976808486638286836
+    second: atlas0 #00000326_50
+  - first:
+      213: -3618381267475446394
+    second: atlas0 #00000326_51
+  - first:
+      213: -5582542746482973196
+    second: atlas0 #00000326_52
+  - first:
+      213: -1296989121442056795
+    second: atlas0 #00000326_53
+  - first:
+      213: 8585197705418630779
+    second: atlas0 #00000326_54
+  - first:
+      213: 2760117275751508172
+    second: atlas0 #00000326_55
+  - first:
+      213: 7992596889444727051
+    second: atlas0 #00000326_56
+  - first:
+      213: -2751260087041166107
+    second: atlas0 #00000326_57
+  - first:
+      213: 1406539602257075091
+    second: atlas0 #00000326_58
+  - first:
+      213: 4029892123409890581
+    second: atlas0 #00000326_59
+  - first:
+      213: 51775298210590137
+    second: atlas0 #00000326_60
+  - first:
+      213: 1764001200644599881
+    second: atlas0 #00000326_61
+  - first:
+      213: -5964176303504800551
+    second: atlas0 #00000326_62
+  - first:
+      213: -4895588059913042042
+    second: atlas0 #00000326_63
+  - first:
+      213: -6491691026189554684
+    second: atlas0 #00000326_64
+  - first:
+      213: -1795878316382051641
+    second: atlas0 #00000326_65
+  - first:
+      213: -276985937130862380
+    second: atlas0 #00000326_66
+  - first:
+      213: 4402356499920852837
+    second: atlas0 #00000326_67
+  - first:
+      213: 1512748940493380492
+    second: atlas0 #00000326_68
+  - first:
+      213: 4338677847398837848
+    second: atlas0 #00000326_69
+  - first:
+      213: 1464733611378068338
+    second: atlas0 #00000326_70
+  - first:
+      213: -5479255027987277705
+    second: atlas0 #00000326_71
+  - first:
+      213: 4372156654009208743
+    second: atlas0 #00000326_72
+  - first:
+      213: -1921501346457598507
+    second: atlas0 #00000326_73
+  - first:
+      213: -6479164592706685832
+    second: atlas0 #00000326_74
+  - first:
+      213: 4662058449320195641
+    second: atlas0 #00000326_75
+  - first:
+      213: -7505503921567708399
+    second: atlas0 #00000326_76
+  - first:
+      213: -8323719039495622170
+    second: atlas0 #00000326_77
+  - first:
+      213: 710644382377046618
+    second: atlas0 #00000326_78
+  - first:
+      213: 267834421445729919
+    second: atlas0 #00000326_79
+  - first:
+      213: 464137758717539387
+    second: atlas0 #00000326_80
+  - first:
+      213: 6785287072565708615
+    second: atlas0 #00000326_81
+  - first:
+      213: -6542718454481962571
+    second: atlas0 #00000326_82
+  - first:
+      213: 3393111412628233371
+    second: atlas0 #00000326_83
+  - first:
+      213: 7896392532022408080
+    second: atlas0 #00000326_84
+  - first:
+      213: -6385615938940837078
+    second: atlas0 #00000326_85
+  - first:
+      213: 5753062653229977201
+    second: atlas0 #00000326_86
+  - first:
+      213: -3175377177360158508
+    second: atlas0 #00000326_87
+  - first:
+      213: 3730039943873115071
+    second: atlas0 #00000326_88
+  - first:
+      213: -8109152499984755777
+    second: atlas0 #00000326_89
+  - first:
+      213: -3766076046697800792
+    second: atlas0 #00000326_90
+  - first:
+      213: -1260873820739358020
+    second: atlas0 #00000326_91
+  - first:
+      213: 4470544372643937519
+    second: atlas0 #00000326_92
+  - first:
+      213: -6436950098494924910
+    second: atlas0 #00000326_93
+  - first:
+      213: 8914326090117645606
+    second: atlas0 #00000326_94
+  - first:
+      213: 1298342367017113870
+    second: atlas0 #00000326_95
+  - first:
+      213: -754987812745414043
+    second: atlas0 #00000326_96
+  - first:
+      213: -3223262591027120831
+    second: atlas0 #00000326_97
+  - first:
+      213: -3329686538058775341
+    second: atlas0 #00000326_98
+  - first:
+      213: 5705054547858156866
+    second: atlas0 #00000326_99
+  - first:
+      213: 4659724996332265876
+    second: atlas0 #00000326_100
+  - first:
+      213: 6688035917438804964
+    second: atlas0 #00000326_101
+  - first:
+      213: 1106364604338160701
+    second: atlas0 #00000326_102
+  - first:
+      213: 5856741410186700559
+    second: atlas0 #00000326_103
+  - first:
+      213: -1718654235495633852
+    second: atlas0 #00000326_104
+  - first:
+      213: 8548834114888483192
+    second: atlas0 #00000326_105
+  - first:
+      213: -4052429192362533483
+    second: atlas0 #00000326_106
+  - first:
+      213: -4584092317616322004
+    second: atlas0 #00000326_107
+  - first:
+      213: 8914617975619396108
+    second: atlas0 #00000326_108
+  - first:
+      213: -1473806261630704250
+    second: atlas0 #00000326_109
+  - first:
+      213: -6830616442933908067
+    second: atlas0 #00000326_110
+  - first:
+      213: -123761552327078963
+    second: atlas0 #00000326_111
+  - first:
+      213: -5381448383372446134
+    second: atlas0 #00000326_112
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: atlas0 #00000326_0
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 1639
+        width: 72
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db0ab0bf130b47743b6bf8b881963bb7
+      internalID: -927330329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 566d9cd4cf7ff5e42b43e9d24b9ead35
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      atlas0 #00000326_0: -927330329
+      atlas0 #00000326_26: -982319514
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

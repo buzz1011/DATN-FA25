@@ -1,0 +1,377 @@
+fileFormatVersion: 2
+guid: 6c2bb293274bf6b43af0f6918ff88c21
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8326973606201748754
+    second: Bouncing-Letters-Loading-Text--unscreen_0
+  - first:
+      213: 2697632239931419513
+    second: Bouncing-Letters-Loading-Text--unscreen_1
+  - first:
+      213: 4073865850775882822
+    second: Bouncing-Letters-Loading-Text--unscreen_2
+  - first:
+      213: 1379889445603334242
+    second: Bouncing-Letters-Loading-Text--unscreen_3
+  - first:
+      213: 7366715923038621185
+    second: Bouncing-Letters-Loading-Text--unscreen_4
+  - first:
+      213: -8091184232109590703
+    second: Bouncing-Letters-Loading-Text--unscreen_5
+  - first:
+      213: -6346365197354352194
+    second: Bouncing-Letters-Loading-Text--unscreen_6
+  - first:
+      213: 5151205794668171322
+    second: Bouncing-Letters-Loading-Text--unscreen_7
+  - first:
+      213: -5514662346819615395
+    second: Bouncing-Letters-Loading-Text--unscreen_8
+  - first:
+      213: 541925852503231445
+    second: Bouncing-Letters-Loading-Text--unscreen_9
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Bouncing-Letters-Loading-Text--unscreen_0
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 146
+        width: 37
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee29a449f95a07c80800000000000000
+      internalID: -8326973606201748754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bouncing-Letters-Loading-Text--unscreen_1
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 145
+        width: 52
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97be0c3ca3aef6520800000000000000
+      internalID: 2697632239931419513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bouncing-Letters-Loading-Text--unscreen_2
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 146
+        width: 54
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64c47123867498830800000000000000
+      internalID: 4073865850775882822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bouncing-Letters-Loading-Text--unscreen_3
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 146
+        width: 49
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2685f7ac32a562310800000000000000
+      internalID: 1379889445603334242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bouncing-Letters-Loading-Text--unscreen_4
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 146
+        width: 16
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10e4ee9f915db3660800000000000000
+      internalID: 7366715923038621185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bouncing-Letters-Loading-Text--unscreen_5
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 146
+        width: 46
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 157bdd05fc656bf80800000000000000
+      internalID: -8091184232109590703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bouncing-Letters-Loading-Text--unscreen_6
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 145
+        width: 47
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb1cacc3a7e2de7a0800000000000000
+      internalID: -6346365197354352194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bouncing-Letters-Loading-Text--unscreen_7
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 146
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a305124c062cc7740800000000000000
+      internalID: 5151205794668171322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bouncing-Letters-Loading-Text--unscreen_8
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 146
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d55489140dbf773b0800000000000000
+      internalID: -5514662346819615395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bouncing-Letters-Loading-Text--unscreen_9
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 145
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5db4e0d01be458700800000000000000
+      internalID: 541925852503231445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Bouncing-Letters-Loading-Text--unscreen_0: -8326973606201748754
+      Bouncing-Letters-Loading-Text--unscreen_1: 2697632239931419513
+      Bouncing-Letters-Loading-Text--unscreen_2: 4073865850775882822
+      Bouncing-Letters-Loading-Text--unscreen_3: 1379889445603334242
+      Bouncing-Letters-Loading-Text--unscreen_4: 7366715923038621185
+      Bouncing-Letters-Loading-Text--unscreen_5: -8091184232109590703
+      Bouncing-Letters-Loading-Text--unscreen_6: -6346365197354352194
+      Bouncing-Letters-Loading-Text--unscreen_7: 5151205794668171322
+      Bouncing-Letters-Loading-Text--unscreen_8: -5514662346819615395
+      Bouncing-Letters-Loading-Text--unscreen_9: 541925852503231445
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
